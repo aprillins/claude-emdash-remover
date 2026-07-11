@@ -1,0 +1,10 @@
+{
+  "matcher": "Write|Edit",
+  "hooks": [
+    {
+      "type": "command",
+      "command": "~/.claude/hooks/strip-emdash.sh",
+      "timeout": 10
+    }
+  ]
+}
